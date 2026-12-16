@@ -6,7 +6,7 @@ category: Your options
 categorySlug: your-options
 readMinutes: 7
 author: Sophia Cranbrook
-lastReviewed: 2026-10-08
+lastReviewed: 2026-12-16
 heroColor: butter
 respondingTo:
   lede: "Bracing for another price hike? Forbes says marketplace premiums are on track to rise about 15% for 2027. Here's how to keep yours in check."
@@ -17,7 +17,7 @@ respondingTo:
   quote: "In the ACA marketplace, insurers have proposed a median premium increase of about 15% for 2027."
   impact: "Your renewal notice will likely show a higher price. Open enrollment starts November 1, and comparing plans on total cost, not just the premium, is how you avoid paying more than you need to."
 summary:
-  - On HealthCare.gov, open enrollment runs from November 1, 2026 to January 15, 2027. Pick a plan by December 15 for coverage that starts January 1. Enroll from December 16 to January 15 and it starts February 1.
+  - On HealthCare.gov, open enrollment runs from November 1, 2026 to January 15, 2027. Pick a plan by December 22 for coverage that starts January 1. CMS extended that date from December 15. Enroll later and coverage starts February 1.
   - Some state-run exchanges use different dates. Idaho, for example, opens October 15 and closes December 15. Check your state's exchange.
   - Insurers proposed a median 15% premium increase for 2027, and 11 insurers have announced exits from some or all of their marketplaces, including Cigna in all 11 of its states.
   - If you do nothing, HealthCare.gov re-enrolls you automatically, sometimes in a plan from a different insurer, at the 2027 price.
@@ -57,6 +57,9 @@ sources:
   - title: Medicare.gov, Joining a plan
     url: https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan
     grade: Primary source
+  - title: Reuters, Trump administration extends Obamacare enrollment period (Dec 15, 2026)
+    url: https://www.aol.com/articles/trump-administration-extend-affordable-care-220333000.html
+    grade: Independent research
 next: lost-your-subsidy-2027-options
 ---
 
@@ -68,7 +71,7 @@ Here are those dates, what changes for 2027, and what happens if you let the win
 
 <div class="figs">
   <div class="fig bg-butter"><div class="n">Nov 1</div><div class="l">open enrollment starts on HealthCare.gov</div></div>
-  <div class="fig bg-coral"><div class="n">Dec 15</div><div class="l">last day to pick a plan for Jan 1 coverage</div></div>
+  <div class="fig bg-coral"><div class="n">Dec 22</div><div class="l">last day to pick a plan for Jan 1 coverage, extended from Dec 15</div></div>
   <div class="fig bg-sage"><div class="n">Jan 15</div><div class="l">open enrollment ends; coverage starts Feb 1</div></div>
 </div>
 
@@ -80,8 +83,8 @@ On HealthCare.gov, which serves most states, open enrollment runs from November 
 
 | When you enroll or change plans | When the 2027 plan starts |
 |---|---|
-| November 1 to December 15, 2026 | January 1, 2027 |
-| December 16, 2026 to January 15, 2027 | February 1, 2027, once you pay the first premium |
+| November 1 to December 22, 2026 (extended from December 15) | January 1, 2027 |
+| December 23, 2026 to January 15, 2027 | February 1, 2027, once you pay the first premium |
 | After January 15, 2027 | Only with a special enrollment period, such as after losing other coverage |
 
 </div>
@@ -115,7 +118,7 @@ If he waits, he's moved to a comparable plan. Say its 2027 price is 15% higher t
 - $600 × 1.15 = $690 a month
 - $90 more each month, or $1,080 more for the year
 
-If he shops in November instead, he sees every 2027 plan in his area side by side, including plans with lower premiums and higher deductibles. He has to choose by December 15 to have his new plan in place on January 1. If he decides on January 10 instead, the switch takes effect February 1.
+If he shops in November instead, he sees every 2027 plan in his area side by side, including plans with lower premiums and higher deductibles. He has to choose by December 22 to have his new plan in place on January 1. If he decides on January 10 instead, the switch takes effect February 1.
 
 Neither choice is automatically right. A cheaper plan with a bigger deductible can cost more in a year with a lot of care. The point is that Luis gets to compare only if he acts inside the window. For ways to weigh premium against deductible, see [DPC plus a bronze plan, with worked numbers](/blog/dpc-plus-bronze-worked-numbers/). You can also run your own numbers in the [stack calculator](/calculator/).
 
@@ -125,7 +128,7 @@ Neither choice is automatically right. A cheaper plan with a bigger deductible c
 - **Check the letter from your insurer.** It tells you if your plan is ending or changing.
 - **Estimate your 2027 income.** Subsidies are based on next year's income, not this year's.
 - **List your doctors and prescriptions.** Check them against each plan's network and drug list before you pick one.
-- **Put December 15 on your calendar.** That's the date for coverage on January 1.
+- **Put December 22 on your calendar.** That's the HealthCare.gov date for coverage on January 1, after CMS extended it from December 15.
 
 ## In the news
 
