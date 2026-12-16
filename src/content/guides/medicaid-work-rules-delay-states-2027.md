@@ -23,7 +23,7 @@ summary:
   - States had until Dec 11 to say whether they'd take a federal option to hold off on cutting people off for not meeting the rules until June 30, 2027. KFF counts 31 states, including D.C., taking it.
   - About a dozen states aren't taking the delay. AP names Idaho, Indiana, Missouri, North Dakota, Oklahoma, South Dakota, Tennessee and Utah, and reports Nebraska, Montana and Iowa have already started.
   - The pause stops denials and disenrollments for not meeting the rules. KFF says states still need to check whether people meet the requirements or qualify for an exclusion.
-  - If you lose Medicaid, you may be able to buy marketplace coverage outside open enrollment. HealthCare.gov's Dec 15 deadline for Jan 1 coverage is tomorrow.
+  - If you lose Medicaid, you may be able to buy marketplace coverage outside open enrollment. HealthCare.gov's deadline for Jan 1 coverage is now Dec 22.
 evidence:
   level: 3
   label: Strong
@@ -67,7 +67,7 @@ AP reports that Idaho, Indiana, Missouri, North Dakota, Oklahoma, South Dakota, 
 - **Open every letter.** Even in states that paused cutoffs, you may be asked to report hours or show you're exempt. Answer by the date on the letter.
 - **Ask about exemptions.** Health conditions, caregiving and other situations can count. If one might apply to you, ask your Medicaid office how to document it.
 - **Keep records.** Pay stubs, volunteer logs and school enrollment papers can all help if you're asked to prove your hours.
-- **Have a backup plan.** If you lose Medicaid, you may be able to buy a marketplace plan outside open enrollment. If you're already shopping for 2027 coverage on HealthCare.gov, tomorrow, Dec 15, is the deadline for coverage that starts Jan 1. Our [guide to 2027 open enrollment dates and changes](/blog/open-enrollment-2027-dates-and-changes/) walks through the calendar.
+- **Have a backup plan.** If you lose Medicaid, you may be able to buy a marketplace plan outside open enrollment. If you're already shopping for 2027 coverage on HealthCare.gov, the deadline for coverage that starts Jan 1 is now Dec 22, after CMS extended it from Dec 15. Our [guide to 2027 open enrollment dates and changes](/blog/open-enrollment-2027-dates-and-changes/) walks through the calendar.
 
 ## In the news
 
