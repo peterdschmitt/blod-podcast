@@ -17,12 +17,12 @@ respondingTo:
   date: "2026-12-12"
   quote: "Following December 31, 2026, customers can still enroll until open enrollment ends on January 15, 2027."
   quoteBy: "Get Covered Illinois, in a statement quoted by ABC7 Chicago"
-  impact: "Your deadline now depends on where you live. Check your own state's marketplace for its date, and if you use HealthCare.gov, plan on Dec 15."
+  impact: "Your deadline now depends on where you live. Check your own state's marketplace for its date, and if you use HealthCare.gov, the date for Jan 1 coverage is now Dec 22."
 summary:
   - At least nine state-run marketplaces took their enrollment sites offline after their shared software vendor, Vimo, flagged a possible security incident on Dec 10.
   - Illinois extended its deadline for Jan 1 coverage to Dec 31, and Georgia extended its deadline to Dec 22. Pennsylvania also extended its deadline.
   - Illinois said no personal customer information was affected, and Georgia said its portal was back up on Dec 12.
-  - CMS told NBC News that HealthCare.gov, the federal marketplace, remains operational. If you use it, Dec 15 is still the date for Jan 1 coverage.
+  - HealthCare.gov, the federal marketplace, stayed up. On Dec 15, CMS extended its deadline for Jan 1 coverage to Dec 22, Reuters reports.
   - Open enrollment still runs through Jan 15, 2027. In Illinois, plans bought from Jan 1 to Jan 15 start Feb 1.
 evidence:
   level: 3
@@ -62,7 +62,7 @@ ABC7 Chicago reports Illinois said no personal customer information had been aff
 - **Georgia:** The deadline for Jan 1 coverage moved from Dec 15 to Dec 22.<sup><a href="#src-2">2</a></sup>
 - **Pennsylvania:** NBC News reports Pennie also extended its deadline. Check pennie.com for the date.
 - **Other affected states:** Check your state marketplace's website or call center directly. Some states that went offline may not change their dates.
-- **HealthCare.gov states:** CMS told NBC News the federal marketplace "remains operational." If you use HealthCare.gov, plan on Dec 15 for coverage that starts Jan 1.
+- **HealthCare.gov states:** CMS told NBC News the federal marketplace "remains operational." On Dec 15, CMS extended the HealthCare.gov deadline for coverage that starts Jan 1 to Dec 22, Reuters reports, after insurers and agents complained of sign-up glitches.
 
 ## What to do now
 
