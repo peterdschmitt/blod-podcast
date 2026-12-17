@@ -23,7 +23,7 @@ summary:
   - Illinois extended its deadline for Jan 1 coverage to Dec 31, and Georgia extended its deadline to Dec 22. Pennsylvania also extended its deadline.
   - Illinois said no personal customer information was affected, and Georgia said its portal was back up on Dec 12.
   - HealthCare.gov, the federal marketplace, stayed up. On Dec 15, CMS extended its deadline for Jan 1 coverage to Dec 22, Reuters reports.
-  - Open enrollment still runs through Jan 15, 2027. In Illinois, plans bought from Jan 1 to Jan 15 start Feb 1.
+  - Illinois open enrollment still runs through Jan 15, 2027, and plans bought from Jan 1 to Jan 15 start Feb 1. HealthCare.gov now stays open through Jan 31.
 evidence:
   level: 3
   label: Strong
@@ -69,7 +69,7 @@ ABC7 Chicago reports Illinois said no personal customer information had been aff
 - **Don't wait for the new date.** An extension gives you breathing room, but sites that just came back can be busy. Sign up as soon as your state's site is working.
 - **Save proof of your attempt.** If you tried to enroll while a site was down, write down the date and time and take a screenshot. It can help if you need to ask the marketplace for help later.
 - **Watch for scams.** Outages and security news bring fake calls and emails. Go to your marketplace by typing its address yourself, and don't share personal details with anyone who contacts you out of the blue.
-- **Know the bigger calendar.** Open enrollment runs through Jan 15, 2027 in most places, but signing up later usually means a later start date. Our [guide to 2027 open enrollment dates and changes](/blog/open-enrollment-2027-dates-and-changes/) walks through it.
+- **Know the bigger calendar.** On HealthCare.gov, open enrollment now runs through Jan 31, 2027, and state-run marketplaces set their own end dates. Signing up later usually means a later start date. Our [guide to 2027 open enrollment dates and changes](/blog/open-enrollment-2027-dates-and-changes/) walks through it.
 - **Think about everyday care too.** Whatever plan you pick, it helps to know how you'll handle routine visits. A direct primary care membership charges a flat monthly fee for visits with the practice's own clinicians. It isn't insurance, so you still need a plan for hospital stays and emergencies. Our [plain-English guide to direct primary care](/blog/direct-primary-care-explained/) explains how it works.
 
 ## In the news
