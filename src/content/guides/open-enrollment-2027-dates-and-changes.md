@@ -6,7 +6,7 @@ category: Your options
 categorySlug: your-options
 readMinutes: 7
 author: Sophia Cranbrook
-lastReviewed: 2026-12-16
+lastReviewed: 2026-12-17
 heroColor: butter
 respondingTo:
   lede: "Bracing for another price hike? Forbes says marketplace premiums are on track to rise about 15% for 2027. Here's how to keep yours in check."
@@ -17,7 +17,7 @@ respondingTo:
   quote: "In the ACA marketplace, insurers have proposed a median premium increase of about 15% for 2027."
   impact: "Your renewal notice will likely show a higher price. Open enrollment starts November 1, and comparing plans on total cost, not just the premium, is how you avoid paying more than you need to."
 summary:
-  - On HealthCare.gov, open enrollment runs from November 1, 2026 to January 15, 2027. Pick a plan by December 22 for coverage that starts January 1. CMS extended that date from December 15. Enroll later and coverage starts February 1.
+  - On HealthCare.gov, open enrollment runs from November 1, 2026 to January 31, 2027. Pick a plan by December 22 for coverage that starts January 1. Enroll from December 23 to January 31 and coverage starts February 1. CMS extended both dates in December, from December 15 and January 15.
   - Some state-run exchanges use different dates. Idaho, for example, opens October 15 and closes December 15. Check your state's exchange.
   - Insurers proposed a median 15% premium increase for 2027, and 11 insurers have announced exits from some or all of their marketplaces, including Cigna in all 11 of its states.
   - If you do nothing, HealthCare.gov re-enrolls you automatically, sometimes in a plan from a different insurer, at the 2027 price.
@@ -60,6 +60,9 @@ sources:
   - title: Reuters, Trump administration extends Obamacare enrollment period (Dec 15, 2026)
     url: https://www.aol.com/articles/trump-administration-extend-affordable-care-220333000.html
     grade: Independent research
+  - title: NBC News, Trump administration extends Obamacare enrollment period (Dec 16, 2026)
+    url: https://www.nbcnewyork.com/news/national-international/trump-administration-extends-obamacare-enrollment-period/6585568/
+    grade: Independent research
 next: lost-your-subsidy-2027-options
 ---
 
@@ -72,20 +75,20 @@ Here are those dates, what changes for 2027, and what happens if you let the win
 <div class="figs">
   <div class="fig bg-butter"><div class="n">Nov 1</div><div class="l">open enrollment starts on HealthCare.gov</div></div>
   <div class="fig bg-coral"><div class="n">Dec 22</div><div class="l">last day to pick a plan for Jan 1 coverage, extended from Dec 15</div></div>
-  <div class="fig bg-sage"><div class="n">Jan 15</div><div class="l">open enrollment ends; coverage starts Feb 1</div></div>
+  <div class="fig bg-sage"><div class="n">Jan 31</div><div class="l">open enrollment ends, extended from Jan 15; coverage starts Feb 1</div></div>
 </div>
 
 ## The dates that matter
 
-On HealthCare.gov, which serves most states, open enrollment runs from November 1, 2026 to January 15, 2027.<sup><a href="#src-1">1</a></sup><sup><a href="#src-2">2</a></sup> Within that window, the date you pick a plan decides when it starts.<sup><a href="#src-1">1</a></sup>
+On HealthCare.gov, which serves most states, open enrollment runs from November 1, 2026 to January 31, 2027, after CMS extended the end date from January 15 in December.<sup><a href="#src-12">12</a></sup> Within that window, the date you pick a plan decides when it starts.<sup><a href="#src-1">1</a></sup>
 
 <div style="overflow-x: auto; margin: 0 0 24px">
 
 | When you enroll or change plans | When the 2027 plan starts |
 |---|---|
 | November 1 to December 22, 2026 (extended from December 15) | January 1, 2027 |
-| December 23, 2026 to January 15, 2027 | February 1, 2027, once you pay the first premium |
-| After January 15, 2027 | Only with a special enrollment period, such as after losing other coverage |
+| December 23, 2026 to January 31, 2027 (extended from January 15) | February 1, 2027, once you pay the first premium |
+| After January 31, 2027 | Only with a special enrollment period, such as after losing other coverage |
 
 </div>
 
@@ -101,7 +104,7 @@ Medicare is separate. If someone in your household has Medicare, their open enro
 
 **Caps and accounts.** No marketplace plan can make one person pay more than $12,000 out of pocket for covered care in 2027, or $24,000 for a family.<sup><a href="#src-7">7</a></sup> Bronze and catastrophic plans still work with a health savings account, and the 2027 contribution limits are $4,500 for one person and $9,000 for a family.<sup><a href="#src-8">8</a></sup><sup><a href="#src-9">9</a></sup>
 
-**What didn't change.** A federal court in Maryland paused several 2027 rule changes in July, including wider eligibility for catastrophic plans and higher out-of-pocket limits for bronze plans. CMS has said open enrollment still runs November 1 to January 15.<sup><a href="#src-2">2</a></sup> If you're 30 or older, you still need a hardship or affordability exemption to buy a catastrophic plan.<sup><a href="#src-9">9</a></sup>
+**What didn't change.** A federal court in Maryland paused several 2027 rule changes in July, including wider eligibility for catastrophic plans and higher out-of-pocket limits for bronze plans. CMS said at the time that open enrollment would still run November 1 to January 15, and in December it extended the end date to January 31.<sup><a href="#src-2">2</a></sup><sup><a href="#src-12">12</a></sup> If you're 30 or older, you still need a hardship or affordability exemption to buy a catastrophic plan.<sup><a href="#src-9">9</a></sup>
 
 ## If you do nothing
 
