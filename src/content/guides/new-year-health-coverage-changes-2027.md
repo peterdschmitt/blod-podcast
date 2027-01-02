@@ -35,7 +35,7 @@ sources:
   - title: House Ways and Means Committee, release on the newly signed health law (Dec 30, 2026)
     url: https://waysandmeans.house.gov/2026/12/30/ways-and-means-delivers-better-access-to-care-for-rural-america-health-care-price-transparency-in-newly-signed-law/
     grade: Primary source
-  - title: "Mintz, Health Care Extenders: Key Changes for 2027 and Beyond (Dec 28, 2026)"
+  - title: Mintz, legal summary of the Health Care Extenders and Improvement Act (Dec 28, 2026)
     url: https://www.mintz.com/insights-center/viewpoints/2146/2026-12-28-health-care-extenders-key-changes-2027-and-beyond
     grade: Independent analysis
 next: medicaid-work-rules-how-to-keep-coverage
